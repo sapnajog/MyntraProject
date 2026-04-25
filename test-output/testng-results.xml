@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="26" passed="22" failed="4" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-26T02:05:56 IST" name="Default suite" finished-at="2026-04-26T02:11:37 IST" duration-ms="340950">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-04-26T02:05:56 IST" name="Default test" finished-at="2026-04-26T02:11:37 IST" duration-ms="340950">
+      <class name="com.myntra.home_menu_runner.HomeMenuPageRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:05:56 IST" name="setUpClass" finished-at="2026-04-26T02:05:56 IST" duration-ms="310" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@2044f708]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:05:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:06:02 IST" duration-ms="6111" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify homepage logo is clickable"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Myntra Home Page Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:06:02 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:06:08 IST" duration-ms="5851" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify logo click after search"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Myntra Home Page Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:06:08 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:06:14 IST" duration-ms="5517" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify search results load"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Myntra Home Page Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:06:14 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:06:19 IST" duration-ms="4830" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify search with invalid product"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Myntra Home Page Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:06:19 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:06:25 IST" duration-ms="6143" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify home page Functionalty"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Myntra Home Page Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:06:25 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:06:31 IST" duration-ms="6254" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify user navigates to PDP via PLP"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Details Page Validation As a user I want to view product details So that I can verify product information before purchase"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:06:31 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:06:37 IST" duration-ms="5682" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify product name is displayed"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Details Page Validation As a user I want to view product details So that I can verify product information before purchase"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'Product name should be visible' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("Product name should be visible")
+public void product_name_should_be_visible() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'Product name should be visible' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("Product name should be visible")
+public void product_name_should_be_visible() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.Product name should be visible(file:///C:/Users/Hp/workspaces/myntra_project/myntra_project/src/test/resources/Features/ProductDetailsPage.feature:12)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:06:37 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:06:43 IST" duration-ms="5963" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify product image is displayed"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Details Page Validation As a user I want to view product details So that I can verify product information before purchase"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:06:43 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:06:49 IST" duration-ms="6244" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify product price is displayed"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Details Page Validation As a user I want to view product details So that I can verify product information before purchase"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:06:49 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:06:55 IST" duration-ms="5936" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify product description is displayed"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Details Page Validation As a user I want to view product details So that I can verify product information before purchase"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:06:55 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:07:01 IST" duration-ms="5838" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify Add to Bag button is enabled"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Details Page Validation As a user I want to view product details So that I can verify product information before purchase"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:07:01 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:07:07 IST" duration-ms="6583" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify delivery validation for pincode"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Details Page Validation As a user I want to view product details So that I can verify product information before purchase"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:07:07 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:08:14 IST" duration-ms="66756" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify delivery validation for pincode"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Details Page Validation As a user I want to view product details So that I can verify product information before purchase"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:08:14 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:09:20 IST" duration-ms="66301" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify delivery validation for pincode"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Details Page Validation As a user I want to view product details So that I can verify product information before purchase"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:09:20 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:10:27 IST" duration-ms="66092" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify delivery validation for pincode"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Details Page Validation As a user I want to view product details So that I can verify product information before purchase"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:10:27 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:10:32 IST" duration-ms="5874" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify product details (brand, name, price)"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Details Page Validation As a user I want to view product details So that I can verify product information before purchase"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:10:32 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:10:38 IST" duration-ms="5833" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify product image is not broken"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Details Page Validation As a user I want to view product details So that I can verify product information before purchase"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:10:38 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:10:45 IST" duration-ms="6465" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify product price is valid"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Details Page Validation As a user I want to view product details So that I can verify product information before purchase"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:10:45 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:10:51 IST" duration-ms="6594" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify product description availability"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Details Page Validation As a user I want to view product details So that I can verify product information before purchase"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at org.testng.Assert.assertTrue(Assert.java:67)
+at com.myntra.stepdefinitions.ProductDetailsPageSteps.verify_description_available(ProductDetailsPageSteps.java:89)
+at ✽.Product description or specifications should be available(file:///C:/Users/Hp/workspaces/myntra_project/myntra_project/src/test/resources/Features/ProductDetailsPage.feature:56)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:10:51 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:10:59 IST" duration-ms="7620" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify category filter for products"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Myntra Product Filter Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:10:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:11:06 IST" duration-ms="7317" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify category filter for products"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Myntra Product Filter Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:11:06 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:11:13 IST" duration-ms="6587" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify category filter for products"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Myntra Product Filter Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:11:13 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:11:18 IST" duration-ms="5681" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify brand filter for products"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Myntra Product Filter Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:11:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:11:26 IST" duration-ms="7454" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify price filter for products"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Myntra Product Filter Validation"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.StaleElementReferenceException">
+            <message>
+              <![CDATA[stale element reference: stale element not found in the current frame
+  (Session info: chrome=147.0.7727.102)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [86e451c502ebc0a261ca64f8532c8c7d, getElementText {id=f.855073DE28383B0B580CA0413D4E5C0B.d.F969CDE60CBFCAAD1916F294B74C4FA2.e.350}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\Hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53376}, goog:processID: 41824, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53376/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (86e451c502ebc0a261ca64f8532c8c7d)] -> xpath: //span[@class='product-discountedPrice']]
+Session ID: 86e451c502ebc0a261ca64f8532c8c7d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=147.0.7727.102)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [86e451c502ebc0a261ca64f8532c8c7d, getElementText {id=f.855073DE28383B0B580CA0413D4E5C0B.d.F969CDE60CBFCAAD1916F294B74C4FA2.e.350}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\Hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53376}, goog:processID: 41824, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53376/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (86e451c502ebc0a261ca64f8532c8c7d)] -> xpath: //span[@class='product-discountedPrice']]
+Session ID: 86e451c502ebc0a261ca64f8532c8c7d
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.getText(RemoteWebElement.java:191)
+at com.myntra.homemenupages.ProductFilterPage.getAllPrices(ProductFilterPage.java:195)
+at com.myntra.stepdefinitions.ProductFilterPageSteps.products_should_be_within_price_range(ProductFilterPageSteps.java:79)
+at ✽.Products should be within price range 500 to 1000(file:///C:/Users/Hp/workspaces/myntra_project/myntra_project/src/test/resources/Features/ProductFiterPage.feature:26)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:11:26 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:11:32 IST" duration-ms="5584" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify color filter for products"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Myntra Product Filter Validation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:11:32 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-26T02:11:37 IST" duration-ms="5473" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify product listing end to end flow"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Product Listing Page Validation"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at org.testng.Assert.assertTrue(Assert.java:67)
+at com.myntra.stepdefinitions.ProductListingPageSteps.verify_products_loaded(ProductListingPageSteps.java:48)
+at ✽.Product listing page should display products(file:///C:/Users/Hp/workspaces/myntra_project/myntra_project/src/test/resources/Features/ProductListingPage.feature:9)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.myntra.home_menu_runner.HomeMenuPageRunner@bccb269]" started-at="2026-04-26T02:11:37 IST" name="tearDownClass" finished-at="2026-04-26T02:11:37 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.myntra.home_menu_runner.HomeMenuPageRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
